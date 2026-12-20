@@ -1,0 +1,11 @@
+name: reusable-dotnet
+on:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  dotnet:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder
+        run: echo "dotnet workflow body is not written yet"

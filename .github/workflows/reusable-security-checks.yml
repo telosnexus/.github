@@ -1,0 +1,11 @@
+name: reusable-security
+on:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder
+        run: echo "security workflow body is not written yet"

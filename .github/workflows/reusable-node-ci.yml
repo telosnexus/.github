@@ -1,0 +1,11 @@
+name: reusable-node
+on:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  node:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder
+        run: echo "node workflow body is not written yet"
